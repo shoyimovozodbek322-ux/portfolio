@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Shoyimov Ozodbek | Shoyimov.DEV</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#070814] text-[#f3f4f6] min-h-screen flex flex-col justify-between antialiased relative px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-48 py-6">
+    
+    <div class="absolute inset-0 bg-mesh opacity-40 pointer-events-none z-0"></div>
+
+    <!-- NAV BAR -->
+    <nav class="relative z-50 glass-card px-6 py-4 flex flex-row justify-between items-center w-full rounded-2xl shadow-xl gap-4 mx-auto">
+        <div class="text-lg sm:text-xl font-bold tracking-wider site-gradient-text uppercase truncate">
+            <i class="fa-solid fa-code-branch mr-2 animate-pulse"></i>Shoyimov.DEV
+        </div>
+        
+        <div class="flex items-center gap-1 sm:gap-2 shrink-0">
+            <i class="fa-solid fa-globe text-indigo-400 text-sm sm:text-base"></i>
+            <select id="langSelector" onchange="changeLanguage(this.value)" class="bg-slate-900/90 text-xs sm:text-sm text-gray-200 border border-purple-500/30 rounded-lg p-1.5 focus:outline-none focus:border-purple-500 cursor-pointer z-50">
+                <option value="uz">O'zbekcha</option>
+                <option value="en">English</option>
+                <option value="ru">Русский</option>
+            </select>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative mx-auto py-12 md:py-20 lg:py-24 text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-12 w-full">
+        <div class="flex-1 space-y-4 sm:space-y-6 z-10 w-full order-2 md:order-1">
+            <div class="inline-flex items-center gap-2 cyber-badge px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-xs font-semibold uppercase tracking-wider mx-auto md:mx-0">
+                <i class="fa-solid fa-user-shield"></i> <span data-key="role-badge">Kiber Xavfsizlik Injeneri & Full-Stack Dasturchi</span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-extrabold text-white leading-tight break-words">
+                <span data-key="greeting">Assalomu Alaykum, Men</span> <br>
+                <span class="site-gradient-text">Shoyimov Ozodbek</span>
+            </h1>
+            <p class="text-gray-300 text-sm sm:text-base md:text-lg max-w-3xl leading-relaxed mx-auto md:mx-0 text-justify md:text-left" data-key="hero-desc">
+                5 yildan ortiq vaqt davomida dasturlash va axborot xavfsizligi sohasida fundamental bilimlarni egallab kelayotgan mutaxassisman. Amaliy xavfsizlik auditi, tizimlarni himoya qilish va yuqori yuklamalarga chidamli dasturiy ta'minotlar yaratish bilan shug'ullanaman.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4 pt-2 w-full sm:w-auto">
+                <a href="#contact" class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:from-indigo-500 hover:to-pink-500 text-white font-medium px-6 py-3 rounded-xl shadow-lg shadow-purple-500/20 transition duration-300 text-center text-sm sm:text-base w-full sm:w-auto" data-key="btn-contact">
+                    Bog'lanish
+                </a>
+                <div class="border border-dashed border-purple-500/40 text-purple-300 font-medium px-6 py-3 rounded-xl flex items-center justify-center gap-2 cursor-not-allowed glass-card text-sm sm:text-base w-full sm:w-auto">
+                    <i class="fa-solid fa-file-pdf"></i> <span data-key="cv-placeholder">[ CV yaqin orada yuklanadi ]</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SHAXSIY MA'LUMOTLAR BO'LIMI -->
+    <section class="w-full py-10 z-10 mx-auto">
+        <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mb-6 text-center md:text-left text-white border-b border-gray-800 pb-3" data-key="about-title">
+            <i class="fa-solid fa-address-card text-indigo-400 mr-2"></i> Shaxsiy Ma'lumotlar
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+            <div class="glass-card p-5 sm:p-6 rounded-2xl flex flex-col justify-between">
+                <div>
+                    <div class="text-[10px] sm:text-xs text-purple-400 font-semibold uppercase mb-1" data-key="meta-birth">Tug'ilgan sana va joy</div>
+                    <div class="text-white font-bold text-base sm:text-lg" data-key="meta-birth-val">24-Avgust, 2007-yil</div>
+                </div>
+                <div class="text-xs sm:text-sm text-gray-400 mt-1" data-key="meta-birth-sub">Qashqadaryo vil., Nishon tumani</div>
+            </div>
+            <div class="glass-card p-5 sm:p-6 rounded-2xl">
+                <div class="text-[10px] sm:text-xs text-purple-400 font-semibold uppercase mb-1" data-key="meta-status">Hozirgi holati</div>
+                <div class="text-white font-bold text-base sm:text-lg" data-key="meta-student">Universitet Talabasi</div>
+                <div class="text-xs text-gray-400 mt-1 leading-relaxed text-justify" data-key="meta-student-desc">Kiberxavfsizlik injeneringi fakultetida tahsil olaman. Nazariy bilimlarni amaliyotda mustahkamlash uchun mustaqil ravishda real kiber-mahsulotlar (products) ustida ishlayman.</div>
+            </div>
+            <div class="glass-card p-5 sm:p-6 rounded-2xl">
+                <div class="text-[10px] sm:text-xs text-purple-400 font-semibold uppercase mb-1" data-key="meta-exp">Tajriba va Yo'nalish</div>
+                <div class="text-white font-bold text-base sm:text-lg" data-key="meta-years">5+ Yillik Amaliyot</div>
+                <div class="text-xs text-gray-400 mt-1 leading-relaxed text-justify" data-key="meta-exp-desc">Ushbu yillar davomida Python, C, C++, JavaScript va C# kabi tillarda xavfsiz skriptlar va ilovalar yozdim, Kali muhitida penetratsion testlar o'tkazdim.</div>
+            </div>
+            <div class="glass-card p-5 sm:p-6 rounded-2xl">
+                <div class="text-[10px] sm:text-xs text-purple-400 font-semibold uppercase mb-1" data-key="meta-cert">Sertifikatlar</div>
+                <div class="space-y-2 mt-1">
+                    <div class="text-xs text-emerald-400 font-bold"><i class="fa-solid fa-certificate mr-1"></i> Certified Ethical Hacker (CEH)</div>
+                    <div class="text-[11px] text-gray-300 leading-tight" data-key="cert-1">"One Million Uzbek Coders" Graduate Certificate</div>
+                    <div class="text-[11px] text-gray-300 leading-tight" data-key="cert-2">"AI Leaders" Official Certificate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KO'NIKMALAR -->
+    <section class="w-full py-10 z-10 mx-auto">
+        <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mb-3 text-center md:text-left text-white border-b border-gray-800 pb-3" data-key="skills-title">
+            <i class="fa-solid fa-code text-pink-500 mr-2"></i> Sanoat standartidagi Top 10 Dasturlash Tillari
+        </h2>
+        <p class="text-xs sm:text-sm text-gray-400 mb-6 text-center md:text-left" data-key="skills-subtitle">Hozirda men mukammal va Junior+ darajada biladigan dasturlash tillari:</p>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4">
+            <div class="glass-card p-3 sm:p-4 rounded-xl text-center"><div class="text-sm sm:text-base font-bold text-white">Python</div><div class="text-[9px] sm:text-[10px] text-purple-400">AI & CyberSec Core</div></div>
+            <div class="glass-card p-3 sm:p-4 rounded-xl text-center"><div class="text-sm sm:text-base font-bold text-white">C++</div><div class="text-[9px] sm:text-[10px] text-purple-400">High-Performance System</div></div>
+            <div class="glass-card p-3 sm:p-4 rounded-xl text-center"><div class="text-sm sm:text-base font-bold text-white">C</div><div class="text-[9px] sm:text-[10px] text-purple-400">Low-Level & Kernel</div></div>
+            <div class="glass-card p-3 sm:p-4 rounded-xl text-center"><div class="text-sm sm:text-base font-bold text-white">JavaScript</div><div class="text-[9px] sm:text-[10px] text-purple-400">Web & Server Security</div></div>
+            <div class="glass-card p-3 sm:p-4 rounded-xl text-center"><div class="text-sm sm:text-base font-bold text-white">C#</div><div class="text-[9px] sm:text-[10px] text-purple-400">Enterprise Apps</div></div>
+            <div class="glass-card p-3 sm:p-4 rounded-xl text-center"><div class="text-sm sm:text-base font-bold text-white">Rust</div><div class="text-[9px] sm:text-[10px] text-purple-400">Memory Safe CyberSec</div></div>
+            <div class="glass-card p-3 sm:p-4 rounded-xl text-center"><div class="text-sm sm:text-base font-bold text-white">Go (Golang)</div><div class="text-[9px] sm:text-[10px] text-purple-400">Cloud & Network Tools</div></div>
+            <div class="glass-card p-3 sm:p-4 rounded-xl text-center"><div class="text-sm sm:text-base font-bold text-white">Java</div><div class="text-[9px] sm:text-[10px] text-purple-400">Android & Back-End</div></div>
+            <div class="glass-card p-3 sm:p-4 rounded-xl text-center"><div class="text-sm sm:text-base font-bold text-white">TypeScript</div><div class="text-[9px] sm:text-[10px] text-purple-400">Strict Web Security</div></div>
+            <div class="glass-card p-3 sm:p-4 rounded-xl text-center"><div class="text-sm sm:text-base font-bold text-white">SQL</div><div class="text-[9px] sm:text-[10px] text-purple-400">Database & Security</div></div>
+        </div>
+    </section>
+
+    <!-- CYBER SECURITY -->
+    <section class="w-full py-10 z-10 mx-auto">
+        <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mb-3 text-center md:text-left text-white border-b border-gray-800 pb-3" data-key="cyber-title">
+            <i class="fa-solid fa-user-shield text-cyan-400 mr-2"></i> Advanced Cyber Security & Linux Operations
+        </h2>
+        <p class="text-xs sm:text-sm text-gray-400 mb-6 text-center md:text-left" data-key="cyber-subtitle">Linux operatsion tizimlari va yuqori tajriba talab qiluvchi professional yo'nalishlarim:</p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="glass-card p-5 rounded-xl">
+                <h4 class="text-xs sm:text-sm font-bold text-cyan-400 mb-2"><i class="fa-solid fa-linux mr-1"></i> Linux Infrastructure</h4>
+                <ul class="text-[11px] sm:text-xs text-gray-400 space-y-1 list-disc list-inside">
+                    <li>Linux Kernel Auditing</li>
+                    <li>Bash Scripting & Automation</li>
+                    <li>Systemd Security Hardening</li>
+                    <li>PAM Authentication Control</li>
+                    <li>Chroot Jail Isolation</li>
+                </ul>
+            </div>
+            <div class="glass-card p-5 rounded-xl">
+                <h4 class="text-xs sm:text-sm font-bold text-pink-400 mb-2"><i class="fa-solid fa-bug-slash mr-1"></i> Reverse Engineering</h4>
+                <ul class="text-[11px] sm:text-xs text-gray-400 space-y-1 list-disc list-inside">
+                    <li>Malware Binary Analysis</li>
+                    <li>APK Decompilation & Modding</li>
+                    <li>Buffer Overflow Exploitation</li>
+                    <li>Disassembling (GDB, Ghidra)</li>
+                    <li>Anti-Debugging Bypass</li>
+                </ul>
+            </div>
+            <div class="glass-card p-5 rounded-xl">
+                <h4 class="text-xs sm:text-sm font-bold text-purple-400 mb-2"><i class="fa-solid fa-mask mr-1"></i> Penetration Testing</h4>
+                <ul class="text-[11px] sm:text-xs text-gray-400 space-y-1 list-disc list-inside">
+                    <li>Network Traffic Sniffing</li>
+                    <li>Kali Linux Tool Automation</li>
+                    <li>Firewall & WAF Evasion</li>
+                    <li>Metasploit Framework</li>
+                    <li>Privilege Escalation (PrivEsc)</li>
+                </ul>
+            </div>
+            <div class="glass-card p-5 rounded-xl">
+                <h4 class="text-xs sm:text-sm font-bold text-emerald-400 mb-2"><i class="fa-solid fa-shield-virus mr-1"></i> Advanced Auditing</h4>
+                <ul class="text-[11px] sm:text-xs text-gray-400 space-y-1 list-disc list-inside">
+                    <li>Phishing Link Security</li>
+                    <li>Cryptographic Auditing</li>
+                    <li>OWASP Top 10 Fixes</li>
+                    <li>Memory Leak Analysis</li>
+                    <li>Secure SDLC Code Review</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- AMALIY LOYIHALAR -->
+    <section class="w-full py-10 z-10 mx-auto">
+        <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mb-6 text-center md:text-left text-white border-b border-gray-800 pb-3" data-key="projects-title">
+            <i class="fa-solid fa-cubes text-purple-400 mr-2"></i> Amaliy Loyihalar & Ishlar
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+            <div class="glass-card p-5 sm:p-6 rounded-2xl flex flex-col justify-between min-h-[260px]">
+                <div>
+                    <div class="text-purple-400 text-2xl mb-3"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3 class="text-base sm:text-lg font-bold text-white mb-2" data-key="p1-title">Cross-Platform Software Engineering</h3>
+                    <p class="text-gray-400 text-xs sm:text-sm leading-relaxed text-justify" data-key="p1-desc">Biznes jarayonlarini avtomatlashtirish, ma'lumotlarni tahlil qilish va maxsus xavfsizlik vositalari uchun barcha turdagi (.exe, .app, .apk, .deb) va har qanday formatdagi dasturiy ta'minotlarni arxitekturaviy loyihalash hamda ishlab chiqish.</p>
+                </div>
+                <span class="mt-4 inline-block text-[10px] sm:text-xs text-indigo-400 font-mono">Status: Production Ready</span>
+            </div>
+            <div class="glass-card p-5 sm:p-6 rounded-2xl flex flex-col justify-between min-h-[260px]">
+                <div>
+                    <div class="text-pink-400 text-2xl mb-3"><i class="fa-solid fa-bug-slash"></i></div>
+                    <h3 class="text-base sm:text-lg font-bold text-white mb-2" data-key="p2-title">Ilovalar Xavfsizligi Auditi</h3>
+                    <p class="text-gray-400 text-xs sm:text-sm leading-relaxed text-justify" data-key="p2-desc">Reverse engineering uslublari yordamida bir nechta mobil va desktop ilovalarning zaifliklarini tekshirish va xavfsizligini tahlil qilish.</p>
+                </div>
+                <span class="mt-4 inline-block text-[10px] sm:text-xs text-pink-400 font-mono">Status: Active Research</span>
+            </div>
+            <div class="glass-card p-5 sm:p-6 rounded-2xl flex flex-col justify-between min-h-[260px]">
+                <div>
+                    <div class="text-emerald-400 text-2xl mb-3"><i class="fa-solid fa-link"></i></div>
+                    <h3 class="text-base sm:text-lg font-bold text-white mb-2" data-key="p3-title">Link Security Checker</h3>
+                    <p class="text-gray-400 text-xs sm:text-sm leading-relaxed text-justify" data-key="p3-desc">Shubhali va zararli internet havolalarini (phishing, virus) avtomatik tekshiruvdan o'tkazuvchi maxsus xavfsizlik vositasi.</p>
+                </div>
+                <span class="mt-4 inline-block text-[10px] sm:text-xs text-emerald-400 font-mono">Status: Completed</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALOQA -->
+    <section id="contact" class="w-full py-12 text-center z-10 mx-auto">
+        <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mb-3 text-white" data-key="contact-title">Men bilan bog'lanish</h2>
+        <p class="text-xs sm:text-sm text-gray-400 mb-8 px-4" data-key="contact-subtitle">Kiberxavfsizlik auditi, ilova yaratish yoki loyihangiz xavfsizligini ta'minlash bo'yicha hamkorlikka tayyorman.</p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <a href="https://t.me/TREONS_01" target="_blank" rel="noopener noreferrer" class="glass-card p-5 rounded-xl flex flex-col items-center gap-2 hover:text-sky-400 transition">
+                <i class="fa-brands fa-telegram text-3xl text-sky-400"></i>
+                <span class="text-[10px] text-gray-500 uppercase font-bold tracking-wider">Telegram</span>
+                <span class="text-xs sm:text-sm font-medium">@TREONS_01</span>
+            </a>
+            <a href="mailto:shoyimovozodbek322@gmail.com" class="glass-card p-5 rounded-xl flex flex-col items-center gap-2 hover:text-rose-400 transition w-full overflow-hidden">
+                <i class="fa-solid fa-envelope text-3xl text-rose-400"></i>
+                <span class="text-[10px] text-gray-500 uppercase tracking-wider font-bold">Email</span>
+                <span class="text-xs sm:text-sm font-medium truncate w-full px-2">shoyimovozodbek322@gmail.com</span>
+            </a>
+            <a href="tel:+998949278186" class="glass-card p-5 rounded-xl flex flex-col items-center gap-2 hover:text-emerald-400 transition sm:col-span-2 lg:col-span-1">
+                <i class="fa-solid fa-phone text-3xl text-emerald-400"></i>
+                <span class="text-[10px] text-gray-500 uppercase tracking-wider font-bold">Phone</span>
+                <span class="text-xs sm:text-sm font-medium whitespace-nowrap">+998 94 927 81 86</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="w-full border-t border-purple-950/40 bg-slate-950/80 py-6 text-center text-xs text-gray-500 z-10 rounded-xl mx-auto mt-4">
+        <div class="px-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div>&copy; 2026 Shoyimov Ozodbek. All rights reserved.</div>
+            <div class="font-mono text-[9px] text-purple-400/70 uppercase tracking-widest" data-key="footer-note">Handcrafted with Next-Gen Security</div>
+        </div>
+    </footer>
+
+    <script>
+        const translations = Object.freeze({
+            uz: {
+                "role-badge": "Kiber Xavfsizlik Injeneri & Full-Stack Dasturchi",
+                "greeting": "Assalomu Alaykum, Men",
+                "hero-desc": "5 yildan ortiq vaqt davomida dasturlash va axborot xavfsizligi sohasida fundamental bilimlarni egallab kelayotgan mutaxassisman. Amaliy xavfsizlik auditi, tizimlarni himoya qilish va yuqori yuklamalarga chidamli dasturiy ta'minotlar yaratish bilan shug'ullanaman.",
+                "btn-contact": "Bog'lanish",
+                "cv-placeholder": "[ CV yaqin orada yuklanadi ]",
+                "about-title": "Shaxsiy Ma'lumotlar",
+                "meta-birth": "Tug'ilgan sana va joy",
+                "meta-birth-val": "24-Avgust, 2007-yil",
+                "meta-birth-sub": "Qashqadaryo vil., Nishon tumani",
+                "meta-status": "Hozirgi holati",
+                "meta-student": "Universitet Talabasi",
+                "meta-student-desc": "Kiberxavfsizlik injeneringi fakultetida tahsil olaman. Nazariy bilimlarni amaliyotda mustahkamlash uchun mustaqil ravishda real kiber-mahsulotlar (products) ustida ishlayman.",
+                "meta-exp": "Tajriba va Yo'nalish",
+                "meta-years": "5+ Yillik Amaliyot",
+                "meta-exp-desc": "Ushbu yillar davomida Python, C, C++, JavaScript va C# kabi tillarda xavfsiz skriptlar va ilovalar yozdim, Kali muhitida penetratsion testlar o'tkazdim.",
+                "meta-cert": "Sertifikatlar",
+                "cert-1": "\"One Million Uzbek Coders\" Graduate Certificate",
+                "cert-2": "\"AI Leaders\" Official Certificate",
+                "skills-title": "Sanoat standartidagi Top 10 Dasturlash Tillari",
+                "skills-subtitle": "Hozirda men mukammal va Junior+ darajada biladigan dasturlash tillari:",
+                "cyber-title": "Advanced Cyber Security & Linux Operations",
+                "cyber-subtitle": "Linux operatsion tizimlari va yuqori tajriba talab qiluvchi professional yo'nalishlarim:",
+                "projects-title": "Amaliy Loyihalar & Ishlar",
+                "p1-title": "Cross-Platform Software Engineering",
+                "p1-desc": "Biznes jarayonlarini avtomatlashtirish, ma'lumotlarni tahlil qilish va maxsus xavfsizlik vositalari uchun barcha turdagi (.exe, .app, .apk, .deb) va har qanday formatdagi dasturiy ta'minotlarni arxitekturaviy loyihalash hamda ishlab chiqish.",
+                "p2-title": "Ilovalar Xavfsizligi Auditi",
+                "p2-desc": "Reverse engineering uslublari yordamida bir nechta mobil va desktop ilovalarning zaifliklarini tekshirish va xavfsizligini tahlil qilish.",
+                "p3-title": "Link Security Checker",
+                "p3-desc": "Shubhali va zararli internet havolalarini (phishing, virus) avtomatik tekshiruvdan o'tkazuvchi maxsus xavfsizlik vositasi.",
+                "contact-title": "Men bilan bog'lanish",
+                "contact-subtitle": "Kiberxavfsizlik auditi, ilova yaratish yoki loyihangiz xavfsizligini ta'minlash bo'yicha hamkorlikka tayyorman.",
+                "footer-note": "Handcrafted with Next-Gen Security"
+            },
+            en: {
+                "role-badge": "Cyber Security Engineer & Full-Stack Developer",
+                "greeting": "Hello, I am",
+                "hero-desc": "A specialist gaining fundamental knowledge in programming and information security for over 5 years. I am engaged in practical security auditing, system hardening, and building high-load software.",
+                "btn-contact": "Contact Me",
+                "cv-placeholder": "[ CV Will Be Uploaded Soon ]",
+                "about-title": "Personal Information",
+                "meta-birth": "Date & Place of Birth",
+                "meta-birth-val": "August 24, 2007",
+                "meta-birth-sub": "Kashkadarya reg., Nishon district",
+                "meta-status": "Current Status",
+                "meta-student": "University Student",
+                "meta-student-desc": "Studying at the Faculty of Cyber Security Engineering. To reinforce theoretical knowledge in practice, I independently build real-world cyber-products.",
+                "meta-exp": "Experience & Profile",
+                "meta-years": "5+ Years of Practice",
+                "meta-exp-desc": "Over these years, I have written secure scripts and apps in Python, C, C++, JavaScript, and C#, and performed penetration testing in Kali environments.",
+                "meta-cert": "Certifications",
+                "cert-1": "\"One Million Uzbek Coders\" Graduate Certificate",
+                "cert-2": "\"AI Leaders\" Official Certificate",
+                "skills-title": "Industry Standard Top 10 Programming Languages",
+                "skills-subtitle": "Programming languages I know fluently at a Junior+ level:",
+                "cyber-title": "Advanced Cyber Security & Linux Operations",
+                "cyber-subtitle": "My top professional areas in cyber security requiring advanced Linux administration and deep logic:",
+                "projects-title": "Practical Projects & Portfolio",
+                "p1-title": "Cross-Platform Software Engineering",
+                "p1-desc": "Architecting and developing high-performance, cyber-hardened software solutions across all major platforms (.exe, .app, .apk, .deb) for business automation and security.",
+                "p2-title": "Application Security Audit",
+                "p2-desc": "Analysed and identified vulnerabilities in multiple mobile and desktop apps using advanced reverse engineering techniques.",
+                "p3-title": "Link Security Checker",
+                "p3-desc": "A security solution that automatically scans suspicious internet URLs for phishing, malware, and threats.",
+                "contact-title": "Get In Touch",
+                "contact-subtitle": "Open for security auditing, application building, or securing your existing architecture.",
+                "footer-note": "Handcrafted with Next-Gen Security"
+            },
+            ru: {
+                "role-badge": "Инженер по Кибербезопасности и Full-Stack Разработчик",
+                "greeting": "Приветствую, я",
+                "hero-desc": "Специалист, получающий фундаментальные знания в области программирования и информационной безопасности уже более 5 лет. Занимаюсь практическим аудитом безопасности, защитой систем и созданием отказоустойчивого ПО.",
+                "btn-contact": "Связаться",
+                "cv-placeholder": "[ CV будет загружено позже ]",
+                "photo-placeholder": "[ Место для фотографии ]",
+                "about-title": "Личная Информация",
+                "meta-birth": "Дата и место рождения",
+                "meta-birth-val": "24 августа, 2007-год",
+                "meta-birth-sub": "Кашкадарьинская обл., Нишанский р-н",
+                "meta-status": "Текущий статус",
+                "meta-student": "Студент Университета",
+                "meta-student-desc": "Обучаюсь на факультете инженерии кибербезопасности. Для закрепления теоретических знаний на практике самостоятельно разрабатываю реальные кибер-продукты.",
+                "meta-exp": "Опыт и Специализация",
+                "meta-years": "5+ Лет Практики",
+                "meta-exp-desc": "За эти годы я писал безопасные скрипты и приложения на Python, C, C++, JavaScript и C#, а также проводил тесты на проникновение в среде Kali.",
+                "meta-cert": "Сертификаты",
+                "cert-1": "Диплом выпускника \"One Million Uzbek Coders\"",
+                "cert-2": "Официальный сертификат \"AI Leaders\"",
+                "skills-title": "Топ-10 Языков Программирования по Стандартам Индустрии",
+                "skills-subtitle": "Языки программирования, которыми я владею уверенно и на уровне Junior+:",
+                "cyber-title": "Advanced Cyber Security & Linux Operations",
+                "cyber-subtitle": "Мои топ профессиональные направления в кибербезопасности, требующие глубокого администрирования Linux:",
+                "projects-title": "Практические Проекты",
+                "p1-title": "Кроссплатформенная инженерия ПО",
+                "p1-desc": "Архитектурное проектирование и разработка высокопроизводительного, киберзащищенного программного обеспечения во всех доступных форматах (.exe, .app, .apk, .deb).",
+                "p2-title": "Аудит безопасности приложений",
+                "p2-desc": "Анализ и выявление уязвимостей в нескольких мобильных и десктопных приложениях методами обратной разработки.",
+                "p3-title": "Проверка безопасности ссылок",
+                "p3-desc": "Инструмент безопасности, автоматически проверяющий подозрительные URL-адреса на фишинг и вредоносное ПО.",
+                "contact-title": "Связаться со мной",
+                "contact-subtitle": "Готов к сотрудничеству в сфере аудита безопасности, разработки ПО или защиты ваших систем.",
+                "footer-note": "Разработано со стандартами безопасности"
+            }
+        });
+
+        function changeLanguage(lang) {
+            if (!translations.hasOwnProperty(lang)) return;
+            const elements = document.querySelectorAll('[data-key]');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-key');
+                if (translations[lang][key] !== undefined) {
+                    element.textContent = translations[lang][key];
+                }
+            });
+        }
+
+        if (window.self !== window.top) {
+            window.top.location = window.self.location;
+        }
+    </script>
+</body>
+</html>
